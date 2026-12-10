@@ -62,6 +62,13 @@
             font-family: 'Syne', sans-serif;
         }
 
+        /* Responsive safety net: prevent big headings from breaking mid-word on small screens */
+        h1, h2, h3, h4 {
+            overflow-wrap: normal;
+            word-break: normal;
+            hyphens: none;
+        }
+
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
             vertical-align: middle;
@@ -200,11 +207,11 @@
                 </div>
                 
                 <p class="font-syne text-lg md:text-xl text-on-surface-variant italic mb-2">Hello, I'm</p>
-                <h1 class="font-syne text-5xl sm:text-7xl lg:text-8xl mb-6 text-white leading-[0.95] hero-text-glow uppercase font-extrabold tracking-tight">
+                <h1 class="font-syne text-[clamp(2.75rem,10vw,6rem)] mb-6 text-white leading-[0.95] hero-text-glow uppercase font-extrabold tracking-tight">
                     Syed Ain<br><span class="text-primary">Ali.</span>
                 </h1>
                 
-                <p class="font-syne text-xl md:text-2xl text-white uppercase tracking-wider mb-6 font-bold flex items-center gap-3">
+                <p class="font-syne text-[clamp(1rem,3.5vw,1.5rem)] text-white uppercase tracking-wider mb-6 font-bold flex items-center gap-3">
                     <span class="w-6 h-[2px] bg-primary"></span>
                     E-Commerce Specialist & Digital Experience Designer
                 </p>
@@ -213,17 +220,17 @@
                     I design and customize Shopify storefronts, manage end-to-end e-commerce operations, and build high-conversion digital experiences that make products easier to discover, understand, and buy.
                 </p>
                 
-                <div class="flex flex-wrap gap-4 mb-14">
-                    <a class="bg-primary hover:bg-primary-hover text-white px-9 py-4 text-xs uppercase tracking-[0.2em] font-semibold transition-all duration-300 border border-primary hover:shadow-[0_0_20px_rgba(230,30,42,0.4)]" href="#work">
+                <div class="flex flex-col sm:flex-row flex-wrap gap-4 mb-14">
+                    <a class="bg-primary hover:bg-primary-hover text-white px-9 py-4 text-xs uppercase tracking-[0.2em] font-semibold transition-all duration-300 border border-primary hover:shadow-[0_0_20px_rgba(230,30,42,0.4)] text-center" href="#work">
                         View Case Studies
                     </a>
-                    <a class="border border-white/40 text-white hover:border-primary hover:text-primary px-9 py-4 text-xs uppercase tracking-[0.2em] font-semibold transition-all duration-300" href="#contact">
+                    <a class="border border-white/40 text-white hover:border-primary hover:text-primary px-9 py-4 text-xs uppercase tracking-[0.2em] font-semibold transition-all duration-300 text-center" href="#contact">
                         Get In Touch
                     </a>
                 </div>
 
                 <!-- Stats Grid -->
-                <div class="grid grid-cols-3 gap-6 max-w-lg border-t border-outline-variant pt-8">
+                <div class="grid grid-cols-3 gap-4 sm:gap-6 max-w-lg border-t border-outline-variant pt-8">
                     <div>
                         <span class="font-syne text-3xl md:text-4xl font-extrabold text-primary">3<span class="text-white">+</span></span>
                         <p class="text-[10px] md:text-xs uppercase tracking-[0.2em] text-on-surface-variant mt-1 font-medium">Years Experience</p>
@@ -240,7 +247,7 @@
             </div>
 
             <!-- Right Portrait Card -->
-            <div class="lg:col-span-5 relative h-full min-h-[500px] flex items-center justify-center p-4">
+            <div class="lg:col-span-5 relative h-full min-h-[380px] sm:min-h-[500px] flex items-center justify-center p-4">
                 <div class="relative w-full aspect-[4/5] border border-outline-variant bg-surface-container overflow-hidden group crimson-border-hover">
                     <div class="absolute inset-0 blend-overlay z-10 pointer-events-none"></div>
                     <img alt="Syed Ain Ali portrait" class="w-full h-full object-cover grayscale contrast-125 group-hover:grayscale-0 transition-all duration-700 fade-bottom" src="https://lh3.googleusercontent.com/aida/AP1WRLt8HphuHMDsv6Ixd09fWBEt3xnTmna4L6NVUMRDX1Ew-27k6UTpv83y3DDBc37F40FI05fTPvMY12H-efpr5KEvwKUKFz1C12g-LNnRXsGnFbtzkqOa1dqWJonuCXouIuw0dpX4-qkr9rEb_Td4ZCS5wt0SsXx07_0QVJF55sM3pHODrBA9sCN7eLhC87U-jddgnjAS-_TPhHLG1zxE3YU9A4Ec5ymt-inqRdozLPYFrizElM5EpUEjJHU">
@@ -265,7 +272,7 @@
             <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-6">
                 <div>
                     <span class="text-xs uppercase tracking-[0.3em] text-primary font-bold block mb-2">// SELECTED WORKS</span>
-                    <h2 class="font-syne text-4xl md:text-6xl font-extrabold uppercase tracking-tight text-white">Featured Case Studies</h2>
+                    <h2 class="font-syne text-[clamp(1.9rem,6vw,3.75rem)] font-extrabold uppercase tracking-tight text-white">Featured Case Studies</h2>
                 </div>
 
                 <!-- Category Filters -->
@@ -289,7 +296,7 @@
                     <div class="lg:col-span-5 flex flex-col justify-center">
                         <span class="font-syne text-3xl font-bold text-primary mb-2">01</span>
                         <span class="text-on-surface-variant text-xs uppercase tracking-[0.25em] mb-4">Shopify · E-Commerce · Liquid Development</span>
-                        <h3 class="font-syne text-3xl md:text-4xl mb-4 uppercase font-bold text-white leading-tight">Pond Supply</h3>
+                        <h3 class="font-syne text-[clamp(1.5rem,5vw,2.25rem)] mb-4 uppercase font-bold text-white leading-tight">Pond Supply</h3>
                         <p class="text-on-surface-variant text-sm md:text-base mb-6 leading-relaxed font-light">
                             Turning a complex product selection process into a simple, guided shopping journey — custom Shopify Liquid sections and an interactive water treatment recommendation experience.
                         </p>
@@ -309,7 +316,7 @@
                     <div class="lg:col-span-5 flex flex-col justify-center order-2 lg:order-1">
                         <span class="font-syne text-3xl font-bold text-primary mb-2">02</span>
                         <span class="text-on-surface-variant text-xs uppercase tracking-[0.25em] mb-4">Shopify · Visual E-Commerce · UI/UX</span>
-                        <h3 class="font-syne text-3xl md:text-4xl mb-4 uppercase font-bold text-white leading-tight">Zefina Art</h3>
+                        <h3 class="font-syne text-[clamp(1.5rem,5vw,2.25rem)] mb-4 uppercase font-bold text-white leading-tight">Zefina Art</h3>
                         <p class="text-on-surface-variant text-sm md:text-base mb-6 leading-relaxed font-light">
                             A visual-first Shopify store for music-inspired album artwork — where the product itself becomes the brand, and the shopping journey stays clean, elegant, and intuitive.
                         </p>
@@ -337,7 +344,7 @@
                     <div class="lg:col-span-5 flex flex-col justify-center">
                         <span class="font-syne text-3xl font-bold text-primary mb-2">03</span>
                         <span class="text-on-surface-variant text-xs uppercase tracking-[0.25em] mb-4">E-Commerce · Complex Product Catalog</span>
-                        <h3 class="font-syne text-3xl md:text-4xl mb-4 uppercase font-bold text-white leading-tight">Vantage Drones Canada</h3>
+                        <h3 class="font-syne text-[clamp(1.5rem,5vw,2.25rem)] mb-4 uppercase font-bold text-white leading-tight">Vantage Drones Canada</h3>
                         <p class="text-on-surface-variant text-sm md:text-base mb-6 leading-relaxed font-light">
                             Making complex drone technology easier to explore and understand — organizing a wide agricultural and enterprise product catalog into clear, confident buying journeys.
                         </p>
@@ -363,7 +370,7 @@
             <!-- Education & Background -->
             <div class="lg:col-span-4 border-b lg:border-b-0 lg:border-r border-outline-variant pb-12 lg:pb-0 lg:pr-12">
                 <span class="text-xs uppercase tracking-[0.3em] text-primary font-bold block mb-4">// BACKGROUND</span>
-                <h2 class="font-syne text-3xl uppercase font-bold text-white mb-8">Education & Skills</h2>
+                <h2 class="font-syne text-[clamp(1.5rem,5vw,1.875rem)] uppercase font-bold text-white mb-8">Education & Skills</h2>
                 
                 <div class="space-y-8 mb-10">
                     <div class="border-l-2 border-primary pl-4">
@@ -393,7 +400,7 @@
             <!-- Work Process -->
             <div class="lg:col-span-5 border-b lg:border-b-0 lg:border-r border-outline-variant pb-12 lg:pb-0 lg:px-12" id="process">
                 <span class="text-xs uppercase tracking-[0.3em] text-primary font-bold block mb-4">// METHODOLOGY</span>
-                <h2 class="font-syne text-3xl uppercase font-bold text-white mb-8">Work Process</h2>
+                <h2 class="font-syne text-[clamp(1.5rem,5vw,1.875rem)] uppercase font-bold text-white mb-8">Work Process</h2>
                 
                 <div class="space-y-6">
                     <div class="flex gap-5 group">
@@ -436,7 +443,7 @@
 
             <!-- Quote Block -->
             <div class="lg:col-span-3 flex flex-col justify-center items-center text-center p-8 bg-surface-container border border-outline-variant relative crimson-border-hover">
-                <span class="font-syne text-6xl leading-none text-primary mb-2">“</span>
+                <span class="font-syne text-6xl leading-none text-primary mb-2">"</span>
                 <p class="font-syne text-lg italic leading-relaxed text-white mb-6 font-medium">
                     Design with purpose. Build with flexibility. Improve with every detail.
                 </p>
@@ -452,7 +459,7 @@
         <div class="max-w-[1360px] mx-auto">
             <div class="mb-16">
                 <span class="text-xs uppercase tracking-[0.3em] text-primary font-bold block mb-2">// EXPANDED PORTFOLIO</span>
-                <h2 class="font-syne text-4xl md:text-5xl uppercase font-extrabold text-white">More Featured Work</h2>
+                <h2 class="font-syne text-[clamp(1.75rem,5.5vw,3rem)] uppercase font-extrabold text-white">More Featured Work</h2>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -514,7 +521,7 @@
         <div class="max-w-[1360px] mx-auto">
             <div class="mb-16">
                 <span class="text-xs uppercase tracking-[0.3em] text-primary font-bold block mb-2">// CAPABILITIES</span>
-                <h2 class="font-syne text-4xl md:text-5xl uppercase font-extrabold text-white">Tools & Specialized Skills</h2>
+                <h2 class="font-syne text-[clamp(1.75rem,5.5vw,3rem)] uppercase font-extrabold text-white">Tools & Specialized Skills</h2>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -590,7 +597,7 @@
             <!-- Left Header & Socials -->
             <div class="lg:col-span-7">
                 <span class="text-xs uppercase tracking-[0.3em] text-primary font-bold block mb-4">// INITIATE CONTACT</span>
-                <h2 class="font-syne text-5xl sm:text-7xl uppercase leading-[0.9] font-extrabold text-white mb-10 tracking-tight">
+                <h2 class="font-syne text-[clamp(2.1rem,9vw,4.5rem)] uppercase leading-[0.95] font-extrabold text-white mb-10 tracking-tight">
                     Let's Build Something<br><span class="text-primary">Exceptional.</span>
                 </h2>
                 <p class="text-on-surface-variant text-base md:text-lg mb-10 max-w-xl leading-relaxed font-light">
