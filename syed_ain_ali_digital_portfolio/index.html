@@ -69,6 +69,13 @@
             hyphens: none;
         }
 
+        /* Force contact heading to never break mid-word */
+        #contact h2 {
+            overflow-wrap: normal !important;
+            word-break: keep-all !important;
+            hyphens: none !important;
+        }
+
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
             vertical-align: middle;
@@ -203,7 +210,7 @@
                 </div>
                 
                 <p class="font-syne text-lg md:text-xl text-on-surface-variant italic mb-2">Hello, I'm</p>
-                <h1 class="font-syne text-[clamp(2.75rem,10vw,6rem)] mb-6 text-white leading-[0.95] hero-text-glow uppercase font-extrabold tracking-tight">
+                <h1 class="font-syne text-[clamp(2.75rem,10vw,6rem)] mb-6 text-white leading-[0.95] hero-text-glow uppercase font-extrabold tracking-tight" style="overflow-wrap:normal; word-break:normal;">
                     Syed Ain<br><span class="text-primary">Ali.</span>
                 </h1>
                 
@@ -593,7 +600,7 @@
             <!-- Left Header & Socials -->
             <div class="lg:col-span-7">
                 <span class="text-xs uppercase tracking-[0.3em] text-primary font-bold block mb-4">// INITIATE CONTACT</span>
-                <h2 class="font-syne text-[clamp(2.1rem,9vw,4.5rem)] uppercase leading-[0.95] font-extrabold text-white mb-10 tracking-tight">
+                <h2 class="font-syne text-[clamp(1.4rem,6.5vw,4rem)] uppercase leading-[0.95] font-extrabold text-white mb-10 tracking-tight" style="overflow-wrap:normal; word-break:keep-all; hyphens:none;">
                     Let's Build Something<br><span class="text-primary">Exceptional.</span>
                 </h2>
                 <p class="text-on-surface-variant text-base md:text-lg mb-10 max-w-xl leading-relaxed font-light">
